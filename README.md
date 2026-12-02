@@ -4,7 +4,7 @@
 
 **Initial release (v1.0.0, December 2026).**
 
-<!-- DOI badge goes here once Zenodo mints it: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX) -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24760901.svg)](https://doi.org/10.5281/zenodo.24760901)
 
 Data, analysis code and tests for a BCH 339N Bioinformatics (UT Austin, Fall 2026) group project on how
 domesticated *Saccharomyces cerevisiae* lost the clove-like phenolic off-flavor (4-vinylguaiacol) through

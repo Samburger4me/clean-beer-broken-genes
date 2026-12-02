@@ -17,4 +17,4 @@ version: 1.0.0
 abstract: "Initial release. Data, analysis pipeline, tests and the main and extended paper for tracing how brewing yeasts lost the clove flavor through loss-of-function mutations in PAD1 and FDC1."
 date-released: 2026-12-01
 keywords: [Saccharomyces cerevisiae, domestication, PAD1, FDC1, phenolic off-flavour, beer, bioinformatics]
-# doi: 10.5281/zenodo.XXXXXXX   (added after Zenodo mints the DOI)
+doi: 10.5281/zenodo.24760901
